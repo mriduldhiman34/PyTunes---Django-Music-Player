@@ -10,3 +10,4 @@ tzdata==2025.1
 urllib3==2.3.0
 yt-dlp==2025.1.26
 ytmusicapi==1.10.0
+python-dotenv
